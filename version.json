@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/fahrisaputra0989-afk/MyWallet-releases/releases/download/v1.0.5/MyWallet.apk",
-  "sha256": "4f474b4a50f9af2a663182be6df92fdef39912b4ef9daf92cac1b1e52e62f90f",
-  "notes_id": "Layar app disembunyiin pas keluar ke recent apps, privasi makin aman 🔒 (bisa dimatiin di Keamanan)\nPopup update sekarang muncul setelah PIN kebuka, nggak numpuk lagi 🚀\nTombol ganti mata uang di saldo lebih rapi dan nggak melar\nPopup update tampil lebih estetik dengan logo dan daftar fitur",
-  "notes": "Layar app disembunyiin pas keluar ke recent apps, privasi makin aman 🔒 (bisa dimatiin di Keamanan)\nPopup update sekarang muncul setelah PIN kebuka, nggak numpuk lagi 🚀\nTombol ganti mata uang di saldo lebih rapi dan nggak melar\nPopup update tampil lebih estetik dengan logo dan daftar fitur"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/fahrisaputra0989-afk/MyWallet-releases/releases/download/v1.0.6/MyWallet.apk",
+  "sha256": "496a045c611231041a0d4450c6166f24955d7177c4b0bd0951928c3c933ada4d",
+  "notes_id": "Fitur baru: catatan hutang dan piutang\nKalkulator dan hutang ada di Beranda\nTambah bahasa Jawa dan Sunda",
+  "notes": "Fitur baru: catatan hutang dan piutang\nKalkulator dan hutang ada di Beranda\nTambah bahasa Jawa dan Sunda"
 }
